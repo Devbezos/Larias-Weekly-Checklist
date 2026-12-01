@@ -1,4 +1,4 @@
-## Interface: 120105, 120100, 120007
+## Interface: 120107, 120105, 120100
 ## Title: Larias' Weekly Checklist
 ## Notes: Weekly checklist with collapsible weeks
 ## Author: Dev
